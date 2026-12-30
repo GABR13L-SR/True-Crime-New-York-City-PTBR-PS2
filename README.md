@@ -1,4 +1,3 @@
-# True-Crime-New-York-City-PTBR-PS2
 Tradução PT-BR — True Crime: New York City (PlayStation 2)
 
 Versão do Patch: 1.0
@@ -33,11 +32,11 @@ IMPORTANTE: Como esta tradução substitui os arquivos do idioma Espanhol, lembr
 
 1. Abra o programa Delta Patcher (ou xdelta UI).
 2. Em Original file, selecione a ISO True Crime - New York City (Europe) (FrEsIt).iso.
-3. Em XDelta patch, selecione o arquivo .xdelta desta tradução.
+3. Em XDelta patch, selecione o arquivo .xdelta desta tradução (disponível na aba Releases).
 4. Clique em Apply patch e aguarde a finalização.
 5. Ao abrir o jogo no PCSX2 ou OPL, escolha o idioma Espanhol na tela inicial para jogar em Português do Brasil.
 
 🙏 Créditos e Contato
 
-• Tradução, Engenharia Reversa e Inserção: GABR13L-SR
+• Tradução, Engenharia Reversa e Inserção: Gabriel
 • Instagram: @gabriel.staehler
