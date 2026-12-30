@@ -3,7 +3,7 @@
 **Versão do Patch:** 1.0  
 **Idioma Base da Tradução:** Espanhol (Europe - Fr, Es, It)  
 **Idioma Traduzido:** Português do Brasil (PT-BR)  
-**Autor:** Gabriel (`@gabriel.staehler`)  
+**Autor:** GABR13L-SR (`@gabriel.staehler`)  
 **Formato do Patch:** `.xdelta`  
 
 ---
