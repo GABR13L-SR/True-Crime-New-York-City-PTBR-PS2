@@ -43,5 +43,5 @@ Para evitar erros de checksum (`XD3_INVALID_INPUT`), aplique o patch sobre a ISO
 ---
 
 ## 🙏 Créditos e Contato
-* **Tradução, Engenharia Reversa e Inserção:** Gabriel
+* **Tradução, Engenharia Reversa e Inserção:** GABR13L-SR
 * **Instagram:** [@gabriel.staehler](https://instagram.com)
